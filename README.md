@@ -43,4 +43,4 @@ Also, in newer OpenCV versions, the tracker is under `cv2.legacy`, so I had to a
 
 ## Run the project
 pip install opencv-contrib-python
-py TrakingMain.py
+py TrackingMain.py
